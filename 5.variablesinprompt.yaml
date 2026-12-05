@@ -2,8 +2,9 @@
   hosts: frontend
   #vars_prompt: 
   #- name: property
-  #  prompt: "please enter your propert"
+  #  prompt: "please enter your property"
   #  private: false
   tasks:
-  - debug:
-     msg: "I got {{property}} from my father"
+  - name: print values
+    debug:
+      msg: "I got {{property}} from my father"
