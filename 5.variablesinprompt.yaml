@@ -3,7 +3,8 @@
   connection: local
   vars_prompt: 
   - name: property
-    prompt: "please enter your username"
+    prompt: "please enter your propert"
+    private: false
   tasks:
   - debug:
      msg: "I got {{property}} from my father"
