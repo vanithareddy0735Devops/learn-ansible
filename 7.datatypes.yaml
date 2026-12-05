@@ -1,0 +1,23 @@
+- name: print datatypes
+  hosts: local
+  connection: local
+  vars:
+    course: "devops"
+    duration: 140
+    toipcs:
+    - shell
+    - linux
+    - ansible
+    trainer:
+     name: siva sir
+     days: 30
+    storypounts: 14.5
+  tasks:
+   - name: print data types
+     debug:
+      msg: |
+       course: "{{course}} : {{course | debug_type}}"
+       duration: "{{duration}} : {{duration | debug_type}}"
+       toipcs: "{{toipcs}} : {{toipcs | debug_type}}"
+       trainer: "{{trainer}} : {{trainer | debug_type}}"
+       storypounts: "{{storypounts}} : {{storypounts | debug_type}}"
