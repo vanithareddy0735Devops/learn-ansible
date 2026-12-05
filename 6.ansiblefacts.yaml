@@ -2,7 +2,11 @@
   hosts: local
   connection: local
   tasks:
-  - debug:
-      msg: | #"{{ansible_facts}}"
-        OS_family: {{ansible_facts.os_family}}
-        IP_adress: {{ansible_facts.default_ipv4.ip_address}}
+  - name: print the facts
+    debug:
+      msg: "{{ansible_facts}}"
+  - name: print 2nd info
+    debug:
+      msg: | 
+        OS family: {{ ansible_facts.os_family }}
+        IP_adress: {{ ansible_facts.default_ipv4.address }}
