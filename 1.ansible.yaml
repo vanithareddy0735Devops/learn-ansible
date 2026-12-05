@@ -1,5 +1,5 @@
-- name: learning ansible
-  hosts: local
+- name: "learning ansible"
+  hosts: localhost
   connection: local
   tasks:
   - name: print hi
