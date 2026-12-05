@@ -13,11 +13,11 @@
      days: 30
     storypounts: 14.5
   tasks:
-   - name: print data types
-     debug:
-      msg: |
-       course: "{{course}} : {{course | debug_type}}"
-       duration: "{{duration}} : {{duration | debug_type}}"
-       toipcs: "{{toipcs}} : {{toipcs | debug_type}}"
-       trainer: "{{trainer}} : {{trainer | debug_type}}"
-       storypounts: "{{storypounts}} : {{storypounts | debug_type}}"
+  - name: print data types
+    debug:
+    msg: |
+      course: "{{ course }} : {{ course | debug_type }}"
+      duration: "{{ duration }} : {{ duration | debug_type }}"
+      toipcs: "{{ toipcs }} : {{ toipcs | debug_type }}"
+      trainer: "{{ trainer }} : {{ trainer | debug_type }}"
+      storypounts: "{{ storypounts }} : {{ storypounts | debug_type }}"
