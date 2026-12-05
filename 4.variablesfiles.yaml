@@ -1,0 +1,9 @@
+- name: variables learning
+  hosts: local
+  connection: local
+  vars_files:
+   - values.yaml
+  tasks:
+  - name: "printing variables"
+    debug:
+     msg: "I got {{property}} from my father"
