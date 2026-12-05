@@ -1,6 +1,5 @@
 - name: variables in prompt
-  hosts: local
-  connection: local
+  hosts: frontend
   #vars_prompt: 
   #- name: property
   #  prompt: "please enter your propert"
