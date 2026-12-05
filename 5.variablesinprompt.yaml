@@ -1,10 +1,10 @@
 - name: variables in prompt
   hosts: local
   connection: local
-  vars_prompt: 
-  - name: property
-    prompt: "please enter your propert"
-    private: false
+  #vars_prompt: 
+  #- name: property
+  #  prompt: "please enter your propert"
+  #  private: false
   tasks:
   - debug:
      msg: "I got {{property}} from my father"
