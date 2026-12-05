@@ -1,0 +1,15 @@
+- name: "install and configure nginx"
+  hosts: frontend
+  become: yes #makes this user get sudo access
+  tasks:
+  - name: "install nginx"
+    package: 
+     name: nginx
+     state: present
+
+  - name: "start nginx"
+    service:
+     name: nginx
+     state: started
+     enabled: yes
+
