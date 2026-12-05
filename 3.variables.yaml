@@ -1,9 +1,11 @@
 - name: variables learning
   hosts: local
   connection: local
+  vars:
+   property: "100 acres"
   tasks:
   - name: "printing variables"
-    vars:
-     property: "10 acres"
+   # vars:
+   # property: "10 acres"
     debug:
      msg: "I got {{property}} from my father"
