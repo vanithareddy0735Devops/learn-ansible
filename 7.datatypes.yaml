@@ -16,8 +16,8 @@
   - name: print data types
     debug:
     msg: |
-      course: "{{ course }} : {{ course | debug_type }}"
-      duration: "{{ duration }} : {{ duration | debug_type }}"
-      toipcs: "{{ toipcs }} : {{ toipcs | debug_type }}"
-      trainer: "{{ trainer }} : {{ trainer | debug_type }}"
-      storypounts: "{{ storypounts }} : {{ storypounts | debug_type }}"
+     course: "{{ course }} : {{ course | debug_type }}"
+     duration: "{{ duration }} : {{ duration | debug_type }}"
+     toipcs: "{{ toipcs }} : {{ toipcs | debug_type }}"
+     trainer: "{{ trainer }} : {{ trainer | debug_type }}"
+     storypounts: "{{ storypounts }} : {{ storypounts | debug_type }}"
