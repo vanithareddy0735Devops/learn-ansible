@@ -1,0 +1,9 @@
+- name: variables in prompt
+  hosts: local
+  connection: local
+  vars_prompt: 
+  - name: property
+    prompt: "please enter your username"
+  tasks:
+  - debug:
+     msg: "I got {{property}} from my father"
