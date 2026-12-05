@@ -9,4 +9,4 @@
     debug:
       msg: | 
         OS family: {{ ansible_facts.os_family }}
-        IP_adress: {{ ansible_facts.default_ipv4.address }}
+        IP_adress: {{ ansible_facts.ipv4.address }}
