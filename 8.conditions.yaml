@@ -1,0 +1,14 @@
+- name: verify conditions
+  hosts: local
+  connection: local
+  vars:
+   given_number: 20
+  tasks:
+  - name: task 1
+    debug: 
+     msg: "this {{ given_number }} is even"
+    when given_number % 2 = 0
+  - name: task 2
+    debug:
+     msg: "this {{ given_number }} is odd"
+    when given_number % 2 ! = 0
