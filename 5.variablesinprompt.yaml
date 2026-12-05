@@ -6,6 +6,6 @@
   #  prompt: "please enter your property"
   #  private: false
   tasks:
-  - name: print values
+  - name: "print values"
     debug:
       msg: "I got {{property}} from my father"
