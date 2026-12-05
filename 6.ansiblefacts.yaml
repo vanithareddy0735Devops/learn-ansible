@@ -4,5 +4,5 @@
   tasks:
   - debug:
       msg: #"{{ansible_facts}}"
-        OS_family: {{ansible_facts['os_family']}}
+        OS_family: {{ansible_facts.os_family}}
         IP_adress: {{ansible_facts.default_ipv4.ip_address}}
