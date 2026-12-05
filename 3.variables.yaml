@@ -1,8 +1,8 @@
 - name: variables learning
   hosts: local
   connection: local
-  vars:
-   property: "100 acres"
+  #vars:
+   #property: "100 acres"
   tasks:
   - name: "printing variables"
    # vars:
