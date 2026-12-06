@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   tasks:
-  - name: printing loops
+  - name: print loops
     debug:
      msg: "hi, this is {{ item }}"
     loops:
