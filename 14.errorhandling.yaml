@@ -6,7 +6,7 @@
   - name: get user Id 
     commmand: id roboshop
     register: output
-    ignore_errors: yes
+    ignore_errors: true
 
   - name: error handling
     command: useradd roboshop
