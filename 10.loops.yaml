@@ -1,0 +1,13 @@
+- name: printing loops
+  hosts: local
+  connection: local
+  tasks:
+  - name: printing loops
+    debug:
+     msg: "hi, this is {{ item }}"
+    loops:
+    - ram
+    - sita
+    - lakshman
+    - urmila
+    - hanuman
