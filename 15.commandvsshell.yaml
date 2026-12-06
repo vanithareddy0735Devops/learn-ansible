@@ -9,4 +9,4 @@
 
   - name: print users
     debug:
-     msg: "users are {{ ec2_user_output }}"
+     msg: "users are {{ ec2_user_outputs }}"
