@@ -1,0 +1,7 @@
+- name: command vs shell
+  hosts: local
+  connection: local
+  tasks:
+  - name: print users
+    command: cat /etc/passwd | grep ec2-user
+    register: ec2_user_outputs
