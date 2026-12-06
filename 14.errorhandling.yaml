@@ -1,0 +1,12 @@
+- name: handling errors
+  hosts: local
+  connection: local
+  tasks:
+  - name: get user Id 
+    commmand: id roboshop
+    register: output
+    ignore_errors: yes
+
+  - name: error handling
+    command: useradd roboshop
+    when: output.rc != 0
