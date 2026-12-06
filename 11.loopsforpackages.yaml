@@ -7,7 +7,7 @@
    - nginx
    - mysql
    - git
-   - non-tools
+   - net-tools
    - htop
   tasks:
   - name: install packages
