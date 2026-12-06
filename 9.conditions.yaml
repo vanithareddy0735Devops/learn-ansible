@@ -1,0 +1,16 @@
+- name: iinsatlling nginx based on conditions
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+  - name: install nginx in Redhat
+    dnf:
+     name: nginx
+     state: present
+    when: ansible_facts.os_family == "Redhat"
+
+  - name: install nginx in dabian
+    dnf:
+     name: nginx
+     state: present
+    when: ansible_facts.os_family == "Debin"
