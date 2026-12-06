@@ -1,6 +1,7 @@
 - name: install applications
   hosts: local
   connection: local
+  become: yes
   vars:
    packages:
    - nginx
