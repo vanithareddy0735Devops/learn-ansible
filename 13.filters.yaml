@@ -1,0 +1,12 @@
+- name: demo on filters
+  hosts: local
+  connection: local
+  vars:
+   names: "vanitha,geethwika,vinod"
+  tasks:
+  - name: use default filters
+    debug:
+     msg: "hi this is {{ name | default('ramesh') }}"
+  - name: use split and trim
+    debug:
+     msg: " hi this is {{ names | split(',') | trim ( )}}"
