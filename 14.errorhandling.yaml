@@ -4,7 +4,7 @@
   become: yes
   tasks:
   - name: get user Id 
-    commmand: id roboshop
+    command: id roboshop
     register: output
     ignore_errors: true
 
