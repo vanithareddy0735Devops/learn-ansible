@@ -1,0 +1,16 @@
+- name: install applications
+  hosts: local
+  connection: local
+  vars:
+   packages:
+   - nginx
+   - mysql
+   - git
+   - non-tools
+   - htop
+  tasks:
+  - name: install packages
+    package:
+     name: "{{ item }}"
+     state: present
+    loop: packages
