@@ -10,3 +10,9 @@
   - name: print users
     debug:
      msg: "users are {{ ec2_user_outputs }}"
+
+  - name: get the files 
+    shell: ls -la > /tmp/files.txt
+    register: files
+    debug:
+     msg: "files are {{ files }}"
