@@ -1,6 +1,7 @@
 - name: handling errors
   hosts: local
   connection: local
+  become: yes
   tasks:
   - name: get user Id 
     commmand: id roboshop
