@@ -2,7 +2,11 @@
   hosts: local
   connection: local
   tasks:
-  - name: print users
+  - name: get users
     #command: cat /etc/passwd | grep ec2-user
     shell: cat /etc/passwd | grep ec2-user
     register: ec2_user_outputs
+
+  - name: print users
+    debug:
+     msg: "users are {{ ec2_user_output }}"
