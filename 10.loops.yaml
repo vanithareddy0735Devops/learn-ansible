@@ -5,7 +5,7 @@
   - name: print loops
     debug:
      msg: "hi, this is {{ item }}"
-    loops:
+    loop:
     - ram
     - sita
     - lakshman
